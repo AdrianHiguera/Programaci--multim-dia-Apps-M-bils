@@ -1,0 +1,31 @@
+package com.example.ollamachat.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Paleta inspirada en la mel i les abelles (tema clar)
+val HoneyLightPrimary = Color(0xFF8B5000)
+val HoneyLightOnPrimary = Color(0xFFFFFFFF)
+val HoneyLightPrimaryContainer = Color(0xFFFFDDB3)
+val HoneyLightOnPrimaryContainer = Color(0xFF2C1600)
+val HoneyLightSecondary = Color(0xFF6B5B4B)
+val HoneyLightOnSecondary = Color(0xFFFFFFFF)
+val HoneyLightSecondaryContainer = Color(0xFFF4DFCB)
+val HoneyLightOnSecondaryContainer = Color(0xFF261A0E)
+val HoneyLightTertiary = Color(0xFF4F6B2A)
+val HoneyLightOnTertiary = Color(0xFFFFFFFF)
+val HoneyLightTertiaryContainer = Color(0xFFD0EEA4)
+val HoneyLightOnTertiaryContainer = Color(0xFF122000)
+
+// Paleta inspirada en la mel i les abelles (tema fosc)
+val HoneyDarkPrimary = Color(0xFFFFB951)
+val HoneyDarkOnPrimary = Color(0xFF4A2800)
+val HoneyDarkPrimaryContainer = Color(0xFF6A3C00)
+val HoneyDarkOnPrimaryContainer = Color(0xFFFFDDB3)
+val HoneyDarkSecondary = Color(0xFFD7C4B0)
+val HoneyDarkOnSecondary = Color(0xFF3B2E21)
+val HoneyDarkSecondaryContainer = Color(0xFF534434)
+val HoneyDarkOnSecondaryContainer = Color(0xFFF4DFCB)
+val HoneyDarkTertiary = Color(0xFFB5D48B)
+val HoneyDarkOnTertiary = Color(0xFF233600)
+val HoneyDarkTertiaryContainer = Color(0xFF374E13)
+val HoneyDarkOnTertiaryContainer = Color(0xFFD0EEA4)
